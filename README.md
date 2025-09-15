@@ -38,7 +38,7 @@ Captured and analyzed network traffic using Wireshark to demonstrate network for
 - **Too many packets**: Used `http` filter to focus on web traffic.
 
 ## GitHub Repository
-[Insert repo URL, e.g., https://github.com/your-username/Wireshark-Packet-Analysis]
+[https://github.com/sterling-genius/Wireshark-Packet-Analysis]
 
 ## Files
 - `web_traffic.pcapng`: Sample capture (redacted).
